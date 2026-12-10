@@ -10,6 +10,7 @@ Introduction
    reference/index
    developer/index
    advanced/index
+   further_reading/index
 
 .. figure:: images/LimeRFE_v1.0_3D.png
    :align: center
